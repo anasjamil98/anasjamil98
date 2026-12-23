@@ -42,6 +42,6 @@ SQL and Trino, Python, Jupyter and pandas, Power BI, Looker Studio, Excel.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/anasjamilaj) · anas_jamil@live.com
+[LinkedIn](https://www.linkedin.com/in/anasjamilaj) · anasjamil.aj1@gmail.com
 
 Views here are my own and not my employer's.
